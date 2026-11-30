@@ -1,9 +1,5 @@
 # Let travelers add a personal checklist item
 
-## The problem
+## User story
 
-The checklist only contains the essentials chosen by the app. Travelers may need to pack something else for their own trip.
-
-## Request
-
-Let a traveler add a personal item to the checklist.
+As a traveler, I want to add a personal item to my checklist so I can pack things specific to my trip.
